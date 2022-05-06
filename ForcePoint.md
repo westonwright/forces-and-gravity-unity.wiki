@@ -1,10 +1,11 @@
-Inherits from ForceProvider
-# Properties:
+# [ForcePoint](https://github.com/westonwright/forces-and-gravity-unity/blob/main/Runtime/Scripts/Monobehaviors/ForcePoint.cs)
+Inherits from [ForceProducer](https://github.com/westonwright/forces-and-gravity-unity/wiki/Force-Producer)
+## Properties:
 * falloffRange
   > Type: float  
   > Default: 10f
   > The distance from this providers central radius (max of local scale) where strength is 0.
-# Methods:
+## Methods:
 * ForceVector(Vector3)
   > Return: Vector3  
   > Returns the force vector from the provided point to the providers origin multiplied by forceStrength. Does not take strength into account.
