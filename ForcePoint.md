@@ -1,5 +1,5 @@
 # [ForcePoint](https://github.com/westonwright/forces-and-gravity-unity/blob/main/Runtime/Scripts/Monobehaviors/ForcePoint.cs)
-Inherits from [ForceProducer](https://github.com/westonwright/forces-and-gravity-unity/wiki/Force-Producer)
+Inherits from [ForceProducer](https://github.com/westonwright/forces-and-gravity-unity/wiki/ForceProducer)
 ## Properties:
 * falloffRange
   > Type: float  
