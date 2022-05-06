@@ -8,5 +8,8 @@ Welcome to the Forces and Gravity wiki! This package gives you the ability to ap
 ## Installing
 see https://github.com/westonwright/forces-and-gravity-unity/blob/main/README.md#Installation
 
+## Setup
+see https://github.com/westonwright/forces-and-gravity-unity/blob/main/README.md#Setup
+
 ## Supported Unity Versions
 Unity 2017 and up
