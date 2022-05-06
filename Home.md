@@ -2,8 +2,8 @@ Welcome to the Forces and Gravity wiki! This package gives you the ability to ap
 
 ## Resources
 * [Features](https://github.com/westonwright/forces-and-gravity-unity/wiki/Features)
-* [Documentation](https://github.com/westonwright/forces-and-gravity-unity/wiki/Documentation)
 * [Code Examples](https://github.com/westonwright/forces-and-gravity-unity/wiki/Code-Examples)
+* [Documentation](https://github.com/westonwright/forces-and-gravity-unity/wiki/Documentation)
 * [Roadmap](https://github.com/westonwright/forces-and-gravity-unity/wiki/Roadmap)
 
 ## Installing
