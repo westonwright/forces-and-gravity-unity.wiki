@@ -3,7 +3,7 @@ Inherits from [ForceProducer](https://github.com/westonwright/forces-and-gravity
 ## Properties:
 * falloffRange
   > Type: float  
-  > Default: 10f
+  > Default: 10
   > The distance from this providers central radius (max of local scale) where strength is 0.
 ## Methods:
 * ForceVector(Vector3)
