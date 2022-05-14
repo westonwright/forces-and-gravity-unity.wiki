@@ -10,7 +10,9 @@ public class ForceProducerExample : ForceProducer
 {
     // you can declare any custom variables or methods
     // consider adding some Gizmos to make it more clear what your ForceProducer is doing
-    
+    // the DrawShapeGizmo() override allows other components to use this shape to draw 
+    // itself at different sizes and is useful for visualization.
+
     // adding and removing this Force Producer to the ForceManagerSO is critical!
     // the base Force Producer class does this for us in OnEnable and OnDisable
     // if you override OnEnable or OnDisable you must add 
@@ -37,7 +39,14 @@ public class ForceProducerExample : ForceProducer
 
     // called from ForceManager
     // return force vector for provided point. Use whatever calculation you want
-    // set strength for weighted mixin
+    // bakes the strength into the vector instead of returning it as a separate value
+    // this is used for additive blending
+    public override Vector3 ForceVector(Vector3 point)
+    {
+        return point.normalized * forceStrength;
+    }
+
+    // set strength for weighted mixing
     // if strength is 0, the force will have no effect
     // if strength is 1, the force will completely saturate the weighted mixing
     // in other force producers, strength is determined by falloff
@@ -45,14 +54,6 @@ public class ForceProducerExample : ForceProducer
     {
         strength = 1;
         // this would just move the point further from the world origin
-        return point.normalized * forceStrength;
-    }
-
-    // returns the full gravity vector regardless of if the point is in the collider or not
-    // not currently called by anything
-    // will usually be the same calculation as function above but without strength
-    public override Vector3 ForceVector(Vector3 point)
-    {
         return point.normalized * forceStrength;
     }
 }
@@ -73,6 +74,8 @@ public class ForceDetectorExample : MonoBehaviour
     {
         // ForcesStaticMembers contains a refrence to the Scriptable Object we need!
         forceManagerSO = ForcesStaticMembers.forceManagerSO;
+
+        // if you are using a rigidbody it is a good idea to turn off gravity for that object here
     }
     
     private void Update()
@@ -85,36 +88,22 @@ public class ForceDetectorExample : MonoBehaviour
             // this function returns an array of force vectors for all of the types of force
             Vector3[] forceVectors = forceManagerSO.GetTotalForcesAtPoint(rb.position, layer);
             
-            // ForcesStaticMembers also stores the count for how many types of forces there are
-            // we want to loop through for each type of force
-            for (int i = 0; i < ForcesStaticMembers.forceTypeCount; i++)
+            if (forceManagerSO != null)
             {
-                // ForceType is an enum with the default 4 force modes (Force, Acceleration, Impulse, VelocityChange)
-                // as well as two additional types (Gravity, Generic) for use in scripts like there.
-                // Gravity ordinarily would act idential to Acceleration but we might need the distinction for some acitons
-                switch ((ForceType)i)
+                if (enableForces)
                 {
-                    case ForceType.Force:
-                        Debug.Log("Force Vector: " + forceVectors[i]);
-                        break;
-                    case ForceType.Acceleration:
-                        Debug.Log("Acceleration Vector: " + forceVectors[i]);
-                        break;
-                    case ForceType.Impulse:
-                        Debug.Log("Impulse Vector: " + forceVectors[i]);
-                        break;
-                    case ForceType.VelocityChang:
-                        Debug.Log("Velocity Change Vector: " + forceVectors[i]);
-                        break;
-                    case ForceType.Gravity:
-                        Debug.Log("Gravity Vector: " + forceVectors[i]);
-                        break;
-                    case ForceType.Generic:
-                        Debug.Log("Generic Vector: " + forceVectors[i]);
-                        break;
+                    int? layer = null;
+                    if (ignoreLayerMask) layer = gameObject.layer;
+                    // ForceManagerSO can give us exclusively additive, exclusively weighted, or both
+                    // The manager handles all the sorting and mixing and Force Producer stuff.
+                    (ForceTypeSO, Vector3)[] forceVectors = forceManagerSO.GetTotalForcesAtPoint(rb.position, layer);
+                    foreach((ForceTypeSO forceType, Vector3 vector) forceVector in forceVectors)
+                    {
+                        Debug.Log("Force Type:" + forceType);
+                        Debug.Log("Force Vector:" + vector);
+                    }
                 }
             }
-            Debug.Log()
         }
     }
 }
