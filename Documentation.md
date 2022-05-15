@@ -15,6 +15,9 @@
 ### [BaseShape](https://github.com/westonwright/forces-and-gravity-unity/wiki/BaseShape)
 #### [BoxShape](https://github.com/westonwright/forces-and-gravity-unity/wiki/BoxShape)
 #### [SphereShape](https://github.com/westonwright/forces-and-gravity-unity/wiki/SphereShape)
+#### [CapsuleShape](https://github.com/westonwright/forces-and-gravity-unity/wiki/CapsuleShape)
+#### [PlaneShape](https://github.com/westonwright/forces-and-gravity-unity/wiki/PlaneShape)
+#### [MeshShape](https://github.com/westonwright/forces-and-gravity-unity/wiki/MeshShape)
 
 
 ## MeshKDTree
