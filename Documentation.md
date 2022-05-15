@@ -33,6 +33,6 @@
 ### [KDTree]()
 ### [VertTriList]()
 
-# [ScriptableObjects](https://github.com/westonwright/forces-and-gravity-unity/tree/main/Runtime/Scripts/Scriptable%20Objects)
+# [Scriptable Objects](https://github.com/westonwright/forces-and-gravity-unity/tree/main/Runtime/Scripts/Scriptable%20Objects)
 ### [ForceManagerSO]()
 ### [ForceTypeSO]()
