@@ -2,7 +2,7 @@
 
 Inherits from [ForceProducer](https://github.com/westonwright/forces-and-gravity-unity/wiki/ForceProducer)
 
-Placeholder
+Creates forces pointing toward the surface of a Shape in the scene. This works with any type of Shape from this package. If using a MeshShape, a MeshShapeKDTree must also be active.
 
 ## Properties:
 * forceRange
@@ -13,15 +13,26 @@ Placeholder
   > Type: float  
   > Default: 0
   > The distance from this providers inner range where strength is 0.
+* bounds
+  > Type: Bounds  
+  > Default: null  
+  > The bounds is defined in the UpdateProducer() method and is used in the PointInRange() method. The bounds is created by the Shape assigned to this creator through the GetExpandedBounds() method on the shape.
+* baseShape
+  > Type: BaseShape  
+  > Default: null  
+  > This is the shape used to define the ForceSurface. This reference is initialized in Awake().
 
 ## Methods:
-* ForceVector(Vector3)
-  > Return: Vector3  
-  > Uses ColliderCalculations to get the closest point on the surface of the provider's collider, with reference to the normal from that point. Returns the inverted normal (pointing down towards the surface) multiplied by forceStrength.
-* ForceVector(Vector3, out float)
-  > Return: Vector3  
-  > Uses ColliderCalculations to get the closest point on the surface of the provider's collider, with reference to the normal from that point. Uses that point to determine distance from surface, which is used to determine strength. Returns the inverted normal (pointing down towards the surface) as well as setting strenth.
-* UpdateActivationRadius()
+* Awake()
+  > Access: private  
   > Return: void  
-  > Use this to update the mesh/collider data for this provider. Needs to be called if the provider has changed position, scale, or rotation.
+  > Used for general setup and initialization. Grabs Shape from object and handles additional cases if the Shape is a mesh collider.  
+* SetFalloffRange(float)
+  > Access: public  
+  > Return: void  
+  > Changes the Falloff Range for this producer to the provided float and then calls UpdateProducer()
+* SetForceRange(float)
+  > Access: public  
+  > Return: void  
+  > Changes the Force Range for this producer to the provided float and then calls UpdateProducer()
 
