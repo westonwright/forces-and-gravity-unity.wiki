@@ -16,7 +16,7 @@ Creates forces pointing toward the surface of a Shape in the scene. This works w
 * bounds
   > Type: Bounds  
   > Default: null  
-  > The bounds is defined in the UpdateProducer() method and is used in the PointInRange() method. The bounds is created by the Shape assigned to this creator through the GetExpandedBounds() method on the shape.
+  > The bounds encompasses the Shape and its Force Range and Falloff Range and is used in the PointInRange() method. It is defined in the UpdateProducer() method and is created by the Shape assigned to this creator through the GetExpandedBounds() method on the shape.
 * baseShape
   > Type: BaseShape  
   > Default: null  
