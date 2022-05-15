@@ -14,4 +14,4 @@ Creates a force in a single direction for the entire scene. This could essential
 * SetForceDirection(Vector3)
   > Access: public  
   > Return: void  
-  > Changes the Force Direction for this producer to the provided float.
+  > Changes the Force Direction for this producer to the provided vector.
