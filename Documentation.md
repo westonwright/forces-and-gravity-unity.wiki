@@ -12,7 +12,7 @@
 ### [RigidbodyForceReceiver](https://github.com/westonwright/forces-and-gravity-unity/wiki/RigidbodyForceReceiver)
 
 ## [Shapes](https://github.com/westonwright/forces-and-gravity-unity/tree/main/Runtime/Scripts/Monobehaviors/Shapes)
-### [BaseShape](https://github.com/westonwright/forces-and-gravity-unity/wiki/BaseShape)
+### ![BaseShape Icon](https://user-images.githubusercontent.com/57042424/168458854-bd6d2c7b-acc2-4e66-83a2-0fd99f30157d.png) [BaseShape](https://github.com/westonwright/forces-and-gravity-unity/wiki/BaseShape)
 #### [BoxShape](https://github.com/westonwright/forces-and-gravity-unity/wiki/BoxShape)
 #### [SphereShape](https://github.com/westonwright/forces-and-gravity-unity/wiki/SphereShape)
 #### [CapsuleShape](https://github.com/westonwright/forces-and-gravity-unity/wiki/CapsuleShape)
