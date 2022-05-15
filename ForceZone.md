@@ -30,7 +30,7 @@ Creates a force in a single direction within the area of a Shape. This works wit
 * SetForceDirection(Vector3)
   > Access: public  
   > Return: void  
-  > Changes the Force Direction for this producer to the provided float.
+  > Changes the Force Direction for this producer to the provided vector.
 * SetFalloffRange(float)
   > Access: public  
   > Return: void  
