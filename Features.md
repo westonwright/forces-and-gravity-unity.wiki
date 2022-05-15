@@ -33,7 +33,7 @@ Currently, there are 5 types of Producers in addition to the base class:
 ### Force Surface  
 Creates forces based on a 'Shape' component. We'll cover shapes later. Force is determined by the distance from the surface and normal data from the Shape.
 
-![Force Surface](https://user-images.githubusercontent.com/57042424/167212031-199a2143-1ef4-4a78-bc84-43367fa5d0b0.gif)
+![Force Surface Gif](https://user-images.githubusercontent.com/57042424/167212031-199a2143-1ef4-4a78-bc84-43367fa5d0b0.gif)
 
 Unique Variables:  
 - *Force Range*
@@ -48,7 +48,7 @@ This is functionally the same as the Force Surface but uses Unity's built-in col
 ### Force Zone
 Creates a force in one direction within an area defined by a 'Shape'. 
 
-![Force Zone](https://user-images.githubusercontent.com/57042424/167212075-6d2320e4-33dc-43fa-b93f-72c4b0d6e62b.gif)
+![Force Zone Gif](https://user-images.githubusercontent.com/57042424/167212075-6d2320e4-33dc-43fa-b93f-72c4b0d6e62b.gif)
 
 Unique Variables:  
 - *Force Direction*
@@ -57,7 +57,7 @@ Unique Variables:
 ### Force Point
 Applies a force towards a single point in space with an inner radius and falloff. The inner range is determined by scale.
 
-![Force Point](https://user-images.githubusercontent.com/57042424/167212115-87caffef-ffdc-4e0e-81fe-f0440695bde0.gif)
+![Force Point Gif](https://user-images.githubusercontent.com/57042424/167212115-87caffef-ffdc-4e0e-81fe-f0440695bde0.gif)
 
 ### Force Global
 Creates a force in one direction for the entire scene.
@@ -74,32 +74,34 @@ Unique Variables:
 Shapes are components you can add to game objects to define an area or surface where forces should be applied. Shapes can either be pre-defined 3D objects with SDF and other properties, or can be a Mesh. It should be possible to create your own custom shapes to fit your needs if necessary. All shapes handle drawing their own Gizmos and creation of Bounding Boxes for culling.
 
 Currently there are 5 Shapes including an unusable base class:
-### Box Shape
+
+### ![BoxShape Icon](https://user-images.githubusercontent.com/57042424/168457907-d388c3ed-513d-45b2-8a01-e22522dc9bbb.png) Box Shape 
+
 This is one of the simplest shapes. It defines a box within the scene.
 
-![Box Shape](https://user-images.githubusercontent.com/57042424/168430690-2cd5df47-deab-46c2-9a38-a0162a53ca64.png)
+![Box Shape Gif](https://user-images.githubusercontent.com/57042424/168430690-2cd5df47-deab-46c2-9a38-a0162a53ca64.png)
 
-### Sphere Shape
+### ![Sphere Shape Icon](https://user-images.githubusercontent.com/57042424/168457970-15fb71b1-ed9f-4166-b82b-e2bd95fadec2.png) Sphere Shape
 This is very similar to the box shape but defines a sphere instead!
 
-![Sphere Shape](https://user-images.githubusercontent.com/57042424/168430750-448d46b8-717a-4845-96ff-e847e7d95739.png)
+![Sphere Shape Gif](https://user-images.githubusercontent.com/57042424/168430750-448d46b8-717a-4845-96ff-e847e7d95739.png)
 
-### Capsule Shape
+### ![Capsule Shape Icon](https://user-images.githubusercontent.com/57042424/168457980-95f9c4b3-1479-442c-92a0-f10caf526683.png) Capsule Shape
 This creates a capsule shape with the same scaling rules as Unity's capsule colliders.
 
-![Capsule Shape](https://user-images.githubusercontent.com/57042424/168432014-3c303b60-88b2-448c-9c01-e6777718d6c9.png)
+![Capsule Shape Gif](https://user-images.githubusercontent.com/57042424/168432014-3c303b60-88b2-448c-9c01-e6777718d6c9.png)
 
-### Plane Shape
-Creates a plane which only applies forces 'above' the plane.
+### ![Plane Shape Icon](https://user-images.githubusercontent.com/57042424/168457989-0f399607-aa37-4277-b2f3-7ec565847871.png) Plane Shape
+Creates a plane that only applies forces 'above' the plane.
 
-![Plane Shape](https://user-images.githubusercontent.com/57042424/168432461-8b90eb3e-df31-4c9f-bd56-79935d68abc2.png)
+![Plane Shape Gif](https://user-images.githubusercontent.com/57042424/168432461-8b90eb3e-df31-4c9f-bd56-79935d68abc2.png)
 
-### Mesh Shape
+### ![Mesh Shape Icon](https://user-images.githubusercontent.com/57042424/168457999-52a658c6-bf8f-44c6-be37-67f479247035.png) Mesh Shape
 Creates a Shape with any mesh. Meshes can be convex or non-convex, but lower poly meshes are recommended for performance.
 
-![Mesh Shape](https://user-images.githubusercontent.com/57042424/168432732-d731212a-b115-4206-9a40-bb7ad233b548.png)
+![Mesh Shape Gif](https://user-images.githubusercontent.com/57042424/168432732-d731212a-b115-4206-9a40-bb7ad233b548.png)
 
-## Rigidbody Force Receiver
+## ![Force Rigidbody Icon](https://user-images.githubusercontent.com/57042424/168458004-6566d001-71fd-461d-9105-808d15d6b8d9.png) Rigidbody Force Receiver
 Attach to a rigidbody to apply forces from *Force Producers* in the scene.
 
 Variables:
