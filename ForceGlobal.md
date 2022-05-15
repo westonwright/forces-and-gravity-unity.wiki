@@ -2,10 +2,16 @@
 
 Inherits from [ForceProducer](https://github.com/westonwright/forces-and-gravity-unity/wiki/ForceProducer)
 
-Placeholder
+Creates a force in a single direction for the entire scene. This could essentially work a gravity for the entire scene.
 
 ## Properties:
-* preview
-  > Type: bool  
-  > Default: true  
-  > Set to true to display gizmos for this producer which should give an idea of its area of effect.
+* forceDirection
+  > Type: Vector3  
+  > Default: (0, -1, 0)  
+  > This is the direction used for applying forces to objects in the scene.
+
+## Methods:
+* SetForceDirection(Vector3)
+  > Access: public  
+  > Return: void  
+  > Changes the Force Direction for this producer to the provided float.
