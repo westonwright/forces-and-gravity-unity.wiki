@@ -2,7 +2,7 @@
 
 Inherits from [ForceProducer](https://github.com/westonwright/forces-and-gravity-unity/wiki/ForceProducer)
 
-Creates a force in a single direction for the entire scene. This could essentially work a gravity for the entire scene.
+Creates a force in a single direction for the entire scene. This could essentially work as baseline gravity for the entire scene.
 
 ## Properties:
 * forceDirection
