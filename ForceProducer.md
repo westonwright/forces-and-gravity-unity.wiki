@@ -1,4 +1,4 @@
-# [ForceProducer](https://github.com/westonwright/forces-and-gravity-unity/blob/main/Runtime/Scripts/Monobehaviors/ForceProducer.cs)
+# [ForceProducer](https://github.com/westonwright/forces-and-gravity-unity/blob/main/Runtime/Scripts/Monobehaviors/Force%20Producers/ForceProducer.cs)
 This is the base class for the Force Producers.  
 This force producer creates a force pulling points towards the origin of the producer. This producer does not use falloff and has an infinite range.
 ## Properties:
