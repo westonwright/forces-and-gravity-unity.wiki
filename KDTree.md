@@ -1,4 +1,4 @@
-# [KDTree](https://github.com/westonwright/forces-and-gravity-unity/tree/main/Runtime/Scripts/Classes)
+# [KDTree](https://github.com/westonwright/forces-and-gravity-unity/tree/main/Runtime/Scripts/Classes/KDTree.cs)
 
 Placeholder
 
