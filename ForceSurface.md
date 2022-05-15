@@ -26,7 +26,7 @@ Creates forces pointing toward the surface of a Shape in the scene. This works w
 * Awake()
   > Access: private  
   > Return: void  
-  > Used for general setup and initialization. Grabs Shape from object and handles additional cases if the Shape is a mesh collider.  
+  > Used for general setup and initialization. Grabs Shape from object and handles additional cases if the Shape is a mesh shape.  
 * SetFalloffRange(float)
   > Access: public  
   > Return: void  
