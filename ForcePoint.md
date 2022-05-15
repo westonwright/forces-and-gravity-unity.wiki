@@ -2,7 +2,7 @@
 
 Inherits from [ForceProducer](https://github.com/westonwright/forces-and-gravity-unity/wiki/ForceProducer)
 
-Creates forces pointing towards a point in the scene. Changing the scale of the object gives the point a radius where forces will be full strength. 
+Creates forces pointing towards a point in the scene. Changing the scale of the object gives the point a radius where forces will be at full strength. 
 
 ## Properties:
 * falloffRange
