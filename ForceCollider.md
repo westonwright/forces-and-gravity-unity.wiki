@@ -9,7 +9,7 @@ Creates forces pointing towards the surface of a collider in the scene. This wor
   > Access: private (exposed)  
   > Type: float  
   > Default: 5  
-  > Force Range is how far above the surface of the collider that forces will remain at full strength  
+  > Falloff Range is the range beyond the Force Range where the forces produced smoothly transition to 0.
 * falloffRange
   > Access: private (exposed)  
   > Type: float  
