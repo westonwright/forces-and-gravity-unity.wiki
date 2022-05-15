@@ -21,6 +21,4 @@
 
 ## [ScriptableObjects](https://github.com/westonwright/forces-and-gravity-unity/tree/main/Runtime/Scripts/Scriptable%20Objects)
 ### ForceManagerSO
-
-## [Enums](https://github.com/westonwright/forces-and-gravity-unity/tree/main/Runtime/Scripts/Enums)
-### ForceType
+### ForceTypeSO
