@@ -8,9 +8,6 @@
 #### [ForceZone](https://github.com/westonwright/forces-and-gravity-unity/wiki/ForceZone)
 #### [ForceGlobal](https://github.com/westonwright/forces-and-gravity-unity/wiki/ForceGlobal)
 
-## [Force Receivers](https://github.com/westonwright/forces-and-gravity-unity/tree/main/Runtime/Scripts/Monobehaviors/Force%20Receivers)
-### [RigidbodyForceReceiver](https://github.com/westonwright/forces-and-gravity-unity/wiki/RigidbodyForceReceiver)
-
 ## ![GenericShape Icon](https://user-images.githubusercontent.com/57042424/168458866-5a342c76-86b6-401d-8468-25a3af234c99.png) [Shapes](https://github.com/westonwright/forces-and-gravity-unity/tree/main/Runtime/Scripts/Monobehaviors/Shapes)
 ### ![BaseShape Icon](https://user-images.githubusercontent.com/57042424/168458854-bd6d2c7b-acc2-4e66-83a2-0fd99f30157d.png) [BaseShape](https://github.com/westonwright/forces-and-gravity-unity/wiki/BaseShape)
 #### ![BoxShape Icon](https://user-images.githubusercontent.com/57042424/168458870-3d913306-04d5-4902-8487-89ac472bb0c0.png) [BoxShape](https://github.com/westonwright/forces-and-gravity-unity/wiki/BoxShape)
@@ -18,6 +15,9 @@
 #### ![CapsuleShape Icon](https://user-images.githubusercontent.com/57042424/168458885-e386ed5b-0419-4236-805d-12f40a4499ca.png) [CapsuleShape](https://github.com/westonwright/forces-and-gravity-unity/wiki/CapsuleShape)
 #### ![PlaneShape Icon](https://user-images.githubusercontent.com/57042424/168458891-9684b462-086f-41fc-9343-8d6ca2636080.png) [PlaneShape](https://github.com/westonwright/forces-and-gravity-unity/wiki/PlaneShape)
 #### ![MeshShape Icon](https://user-images.githubusercontent.com/57042424/168458940-03b66d3b-423a-4d0d-bd09-5dcd0e77b3e8.png) [MeshShape](https://github.com/westonwright/forces-and-gravity-unity/wiki/MeshShape)
+
+## [Force Receivers](https://github.com/westonwright/forces-and-gravity-unity/tree/main/Runtime/Scripts/Monobehaviors/Force%20Receivers)
+### [RigidbodyForceReceiver](https://github.com/westonwright/forces-and-gravity-unity/wiki/RigidbodyForceReceiver)
 
 ## [Mesh KD Trees](https://github.com/westonwright/forces-and-gravity-unity/tree/main/Runtime/Scripts/Monobehaviors/MeshKDTrees)
 ### ![MeshKDTree Icon](https://user-images.githubusercontent.com/57042424/168458906-386432e8-a9b9-4d9a-9e75-c4cfd65eae34.png) [MeshKDTree](https://github.com/westonwright/forces-and-gravity-unity/wiki/MeshKDTree)
