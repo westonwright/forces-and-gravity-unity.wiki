@@ -12,7 +12,7 @@ Creates forces pointing toward the surface of a Shape in the scene. This works w
 * falloffRange
   > Type: float  
   > Default: 0
-  > The distance from this Provider's inner range where strength is 0.
+  > Falloff Range is the range beyond the Force Range where the forces produced smoothly transition to 0.
 * bounds
   > Type: Bounds  
   > Default: null  
