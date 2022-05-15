@@ -1,7 +1,6 @@
 ## Force Producers
 *Force Producers* calculate the force applied to a point in space depending on the type of producer.  
-Producers can individually apply a different type of force (Force, Acceleration, Impulse, VelocityChange)  
-and can use additive or weighted blending to mix with other producers.
+Producers can individually apply a different type of force (Force, Acceleration, Impulse, VelocityChange) and can use additive or weighted blending to mix with other producers.
 You can create arbitrary types of 'force' and decide how you want them to affect objects in your scene through your own code or built-in systems. These custom forces can also selectively mix with other custom forces and use Layer Masks for further specification.
 
 All Force Producers inherit from the the 'ForceProducer' class and have some variables in common:
