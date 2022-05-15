@@ -27,15 +27,15 @@
 
 
 # [Static](https://github.com/westonwright/forces-and-gravity-unity/tree/main/Runtime/Scripts/Static)
-### [ColliderCalculations]()
-### [ForcesStaticMembers]()
+### [ColliderCalculations](https://github.com/westonwright/forces-and-gravity-unity/wiki/ColliderCalculations)
+### [ForcesStaticMembers](https://github.com/westonwright/forces-and-gravity-unity/wiki/ForcesStaticMembers)
 
 
 # [Classes](https://github.com/westonwright/forces-and-gravity-unity/tree/main/Runtime/Scripts/Classes)
-### [KDTree]()
-### [VertTriList]()
+### [KDTree](https://github.com/westonwright/forces-and-gravity-unity/wiki/KDTree)
+### [VertTriList](https://github.com/westonwright/forces-and-gravity-unity/wiki/VertTriList)
 
 
 # [Scriptable Objects](https://github.com/westonwright/forces-and-gravity-unity/tree/main/Runtime/Scripts/Scriptable%20Objects)
-### [ForceManagerSO]()
-### [ForceTypeSO]()
+### [ForceManagerSO](https://github.com/westonwright/forces-and-gravity-unity/wiki/ForceManagerSO)
+### [ForceTypeSO](https://github.com/westonwright/forces-and-gravity-unity/wiki/ForceTypeSO)
