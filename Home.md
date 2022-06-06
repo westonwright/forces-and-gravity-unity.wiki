@@ -9,6 +9,7 @@ Basically, this means you can walk on a sphere... or a donut! Or fling things of
 * [Code Examples](https://github.com/westonwright/forces-and-gravity-unity/wiki/Code-Examples)
 * [Documentation](https://github.com/westonwright/forces-and-gravity-unity/wiki/Documentation)
 * [Roadmap](https://github.com/westonwright/forces-and-gravity-unity/wiki/Roadmap)
+* [Tips](https://github.com/westonwright/forces-and-gravity-unity/wiki/Tips)
 
 ## Installing
 see: https://github.com/westonwright/forces-and-gravity-unity/blob/main/README.md#Installation
