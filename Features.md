@@ -3,7 +3,7 @@
 Producers can individually apply a different type of force (Force, Acceleration, Impulse, VelocityChange) and can use additive or weighted blending to mix with other producers.
 You can create arbitrary types of 'force' and decide how you want them to affect objects in your scene through your own code or built-in systems. These custom forces can also selectively mix with other custom forces and use Layer Masks for further specification.
 
-All Force Producers inherit from the the 'ForceProducer' class and have some variables in common:
+All Force Producers inherit from the 'ForceProducer' class and have some variables in common:
 - *Preview*
   > Displays a Gizmo for the producer being displayed and its falloff. Changes Color based on Force Type and if the force is enabled.
 
